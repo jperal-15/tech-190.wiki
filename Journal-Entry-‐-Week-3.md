@@ -1,8 +1,8 @@
-# Jeremy Peralta 
+Jeremy Peralta 
 
-# TECH190 
+TECH190 
 
-# 9/18/23 - 9/22/23 
+9/18/23 - 9/22/23 
 
 ## The Last Week of Making Flailing Fowl 
 
