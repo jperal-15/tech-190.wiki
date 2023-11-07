@@ -1,0 +1,3 @@
+Hello Professor,
+
+If you are reading this then that means welcome to my Unity and game development journey through Unity! The first challenge I encountered was making a Github account and linking Github Co-pilot with my Visual Studio account. I realized the main issue was that Co-pilot would automatically turn off if I logged in with my MC account. So, my solution to this was logging with my Gmail account to allow Co-pilot to run off an account unrelated to my school account.
